@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://news.sportspulse.invalid/">
+  <title>SportsPulse synthetic Atom feed</title>
+  <id>urn:sportspulse:feed:demo</id>
+  <updated>2026-11-17T19:00:00Z</updated>
+  <entry xml:base="articles/">
+    <title>Полюс объявил матч</title>
+    <id>urn:sportspulse:demo:match</id>
+    <link rel="self" href="/publisher-entry"/>
+    <link rel="alternate" href="match"/>
+    <updated>2026-11-17T20:00:00+03:00</updated>
+    <summary type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml"><p>Анонс матча.</p><style>ignore me</style></div></summary>
+  </entry>
+</feed>

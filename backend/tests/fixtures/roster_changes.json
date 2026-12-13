@@ -1,0 +1,132 @@
+{
+  "schema_version": 2,
+  "source_id": "sportspulse-synthetic",
+  "dataset_key": "sp10-roster-demo",
+  "input_origin": "synthetic_fixture",
+  "permission_ref": "sportspulse-local-test-v1",
+  "scope": {
+    "kind": "roster_history",
+    "sport": "hockey"
+  },
+  "coverage": "partial",
+  "observation_basis": "source",
+  "snapshot_key": "october-changes",
+  "observed_at": "2026-10-20T09:00:00Z",
+  "retrieved_at": "2026-10-20T09:05:00Z",
+  "evidence": [
+    {
+      "evidence_id": "transfer",
+      "url": "https://rosters.example.invalid/demo/transfer",
+      "source_date": "2026-10-15"
+    },
+    {
+      "evidence_id": "promotion",
+      "url": "https://rosters.example.invalid/demo/club-appointment",
+      "source_date": "2026-10-16"
+    },
+    {
+      "evidence_id": "callup",
+      "url": "https://rosters.example.invalid/demo/ice-cup",
+      "source_date": "2026-10-10"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "new-player",
+      "kind": "membership",
+      "evidence_refs": [
+        "transfer"
+      ],
+      "data": {
+        "person": {
+          "external": {
+            "namespace": "fixture.person",
+            "id": "player"
+          }
+        },
+        "team": {
+          "external": {
+            "namespace": "fixture.team",
+            "id": "club-b"
+          }
+        },
+        "role": "player",
+        "starts_on": "2026-10-15",
+        "source_role": "нападающий",
+        "replaces": {
+          "kind": "transfer",
+          "team": {
+            "external": {
+              "namespace": "fixture.team",
+              "id": "club-a"
+            }
+          },
+          "role": "player",
+          "starts_on": "2026-09-05"
+        }
+      }
+    },
+    {
+      "record_id": "new-coach",
+      "kind": "membership",
+      "evidence_refs": [
+        "promotion"
+      ],
+      "data": {
+        "person": {
+          "external": {
+            "namespace": "fixture.person",
+            "id": "coach"
+          }
+        },
+        "team": {
+          "external": {
+            "namespace": "fixture.team",
+            "id": "club-a"
+          }
+        },
+        "role": "head_coach",
+        "starts_on": "2026-10-16",
+        "source_role": "главный тренер",
+        "evidence_kind": "appointment",
+        "replaces": {
+          "kind": "role_change",
+          "team": {
+            "external": {
+              "namespace": "fixture.team",
+              "id": "club-a"
+            }
+          },
+          "role": "assistant_coach",
+          "starts_on": "2026-09-05"
+        }
+      }
+    },
+    {
+      "record_id": "national-callup",
+      "kind": "membership",
+      "evidence_refs": [
+        "callup"
+      ],
+      "data": {
+        "person": {
+          "external": {
+            "namespace": "fixture.person",
+            "id": "player"
+          }
+        },
+        "team": {
+          "external": {
+            "namespace": "fixture.team",
+            "id": "national"
+          }
+        },
+        "role": "player",
+        "event": "fixture-ice-cup-2026",
+        "evidence_kind": "callup",
+        "starts_on": "2026-10-12",
+        "ends_on": "2026-10-20"
+      }
+    }
+  ]
+}

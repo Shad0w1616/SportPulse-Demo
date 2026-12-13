@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>SportsPulse synthetic hockey feed</title>
+    <link>https://news.sportspulse.invalid/</link>
+    <description>Fictional news for offline testing.</description>
+    <item>
+      <guid isPermaLink="false">fixture-rss-001</guid>
+      <title><![CDATA[<b>Комета</b> объявила состав]]></title>
+      <link>https://news.sportspulse.invalid:443/articles/comet#roster</link>
+      <pubDate>Mon, 16 Nov 2026 17:00:00 +0300</pubDate>
+      <description><![CDATA[<p>Тестовый анонс.</p><script>ignore me</script>]]></description>
+      <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/">Full article stays out of storage.</content:encoded>
+    </item>
+    <item>
+      <guid isPermaLink="false">fixture-rss-001</guid>
+      <title>Другая ссылка той же публикации</title>
+      <link>https://news.sportspulse.invalid/articles/comet-copy</link>
+      <pubDate>Mon, 16 Nov 2026 17:00:00 +0300</pubDate>
+    </item>
+    <item>
+      <guid isPermaLink="false">fixture-rss-002</guid>
+      <title>Реплей по канонической ссылке</title>
+      <link>https://news.sportspulse.invalid/articles/comet</link>
+      <pubDate>Mon, 16 Nov 2026 17:00:00 +0300</pubDate>
+    </item>
+  </channel>
+</rss>

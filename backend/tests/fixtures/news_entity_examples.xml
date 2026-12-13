@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://news.sportspulse.invalid/">
+  <title>Вымышленные примеры распознавания</title>
+  <id>urn:sportspulse:sp12:examples</id>
+  <updated>2026-11-17T20:00:00Z</updated>
+  <entry>
+    <id>sp12-before-transfer</id><link href="/sp12/before-transfer"/>
+    <title>Полярные Кометы представили заявку. Арина Примерова сыграет вечером</title>
+    <published>2026-10-14T20:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-person-only</id><link href="/sp12/person-only"/>
+    <title>Марк Вымыслов рассказал о своей работе</title>
+    <published>2026-10-16T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-transliteration</id><link href="/sp12/transliteration"/>
+    <title>Arina Primerova announced a new project</title>
+    <published>2026-10-16T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-homonym</id><link href="/sp12/homonym"/>
+    <title>Арина Примерова рассказала о матче</title>
+    <published>2026-10-16T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-former-team</id><link href="/sp12/former-team"/>
+    <title>Полярные Кометы получили поздравление. Арина Примерова записала обращение</title>
+    <published>2026-10-15T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-callup</id><link href="/sp12/callup"/>
+    <title>Северные Маяки и Сборная Полярного кубка поздравили игрока. Арина Примерова выступила на церемонии</title>
+    <published>2026-10-17T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-after-callup</id><link href="/sp12/after-callup"/>
+    <title>Сборная Полярного кубка вышла на лёд. Примерова дала интервью</title>
+    <published>2026-10-20T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-foreign</id><link href="/sp12/foreign"/>
+    <title>Футбол. Футбольные Маяки провели товарищеский матч</title>
+    <published>2026-10-16T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-weak</id><link href="/sp12/weak"/>
+    <title>Примерова открыла выставку</title>
+    <published>2026-10-16T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-no-mention</id><link href="/sp12/no-mention"/>
+    <title>Примеровская библиотека открыла новый зал</title>
+    <published>2026-10-16T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-team-alias</id><link href="/sp12/team-alias"/>
+    <title>Ligue de Glace. Поддержка Полярных Комет помогла юниорам</title>
+    <published>2026-10-16T12:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp12-reference-alias</id><link href="/sp12/reference-alias"/>
+    <title>Спортивный архив показал подборку «Куньлунь Ред Стар»</title>
+    <published>2026-10-16T12:00:00Z</published>
+  </entry>
+</feed>

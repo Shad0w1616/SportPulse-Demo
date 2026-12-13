@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://news.sportspulse.invalid/">
+  <title>SportsPulse SP-14 synthetic demo</title>
+  <id>urn:sportspulse:sp14:demo</id>
+  <updated>2026-11-17T13:00:00Z</updated>
+  <entry>
+    <id>sp14-contract-first</id><link href="/sp14/contract-first"/>
+    <title>Куньлунь Ред Стар подписал контракт. Зимний сбор, годовой срок</title>
+    <published>2026-11-17T10:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp14-contract-second</id><link href="/sp14/contract-second"/>
+    <title>Годовой срок, зимний сбор. Куньлунь Ред Стар подписал договор</title>
+    <published>2026-11-17T11:00:00Z</published>
+  </entry>
+  <entry>
+    <id>sp14-weak-alias</id><link href="/sp14/weak-alias"/>
+    <title>Спартак сообщил о событии</title>
+    <published>2026-11-17T12:00:00Z</published>
+  </entry>
+</feed>

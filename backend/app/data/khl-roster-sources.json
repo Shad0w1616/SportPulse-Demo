@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "provider": "khl-mobile-webcaster",
+  "team_ids": {
+    "avangard-omsk": 34,
+    "avtomobilist-yekaterinburg": 190,
+    "admiral-vladivostok": 418,
+    "ak-bars-kazan": 53,
+    "amur-khabarovsk": 54,
+    "barys-astana": 198,
+    "dinamo-minsk": 207,
+    "dynamo-moscow": 719,
+    "lada-togliatti": 66,
+    "lokomotiv-yaroslavl": 1,
+    "metallurg-magnitogorsk": 37,
+    "neftekhimik-nizhnekamsk": 71,
+    "salavat-yulaev-ufa": 38,
+    "severstal-cherepovets": 56,
+    "shanghai-dragons": 568,
+    "sibir-novosibirsk": 29,
+    "ska-saint-petersburg": 24,
+    "spartak-moscow": 7,
+    "torpedo-nizhny-novgorod": 26,
+    "traktor-chelyabinsk": 25,
+    "hc-sochi": 451,
+    "cska-moscow": 2
+  }
+}

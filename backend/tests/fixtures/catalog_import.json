@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "source_id": "sportspulse-synthetic",
+  "permission_ref": "sportspulse-local-test-v1",
+  "input_origin": "synthetic_fixture",
+  "dataset_key": "comets-roster",
+  "snapshot_key": "fixture-001",
+  "scope": {
+    "kind": "club_roster",
+    "sport": "fixture-sport",
+    "team": {"record_id": "t1"},
+    "season": {"league": "fixture-league", "slug": "2026-27"},
+    "roles": ["player"]
+  },
+  "observed_at": "2026-11-16T09:00:00Z",
+  "retrieved_at": "2026-11-16T09:05:00Z",
+  "observation_basis": "source",
+  "evidence": [{"evidence_id": "e1", "url": "https://roster.example.invalid/001"}],
+  "records": [
+    {
+      "record_id": "m1",
+      "kind": "membership",
+      "evidence_refs": ["e1"],
+      "data": {
+        "team": {"record_id": "t1"}, "person": {"record_id": "p1"},
+        "season": {"league": "fixture-league", "slug": "2026-27"},
+        "role": "player", "starts_on": "2026-09-05"
+      }
+    },
+    {
+      "record_id": "t1",
+      "kind": "team",
+      "evidence_refs": ["e1"],
+      "data": {
+        "external": {"namespace": "fixture.team", "id": "club-001"},
+        "name": "Fixture Comets", "sport": "fixture-sport", "country": "BY", "kind": "club"
+      }
+    },
+    {
+      "record_id": "p1",
+      "kind": "person",
+      "evidence_refs": ["e1"],
+      "data": {
+        "external": {"namespace": "fixture.person", "id": "001"},
+        "name": "Demo Avery Example"
+      }
+    },
+    {
+      "record_id": "a1",
+      "kind": "person_alias",
+      "evidence_refs": ["e1"],
+      "data": {"person": {"record_id": "p1"}, "alias": "A. Example (demo)"}
+    },
+    {
+      "record_id": "s1",
+      "kind": "participation",
+      "evidence_refs": ["e1"],
+      "data": {"team": {"record_id": "t1"}, "season": {"league": "fixture-league", "slug": "2026-27"}}
+    }
+  ]
+}

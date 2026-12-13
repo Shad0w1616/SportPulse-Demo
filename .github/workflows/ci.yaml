@@ -1,0 +1,37 @@
+name: Public release gate
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start isolated PostgreSQL 17
+        run: |
+          docker compose -f compose.test.yaml build api
+          docker compose -f compose.test.yaml up -d --wait db
+      - name: Regression and source checks
+        run: |
+          docker compose -f compose.test.yaml run --rm api ruff check .
+          docker compose -f compose.test.yaml run --rm api ruff format --check .
+          docker compose -f compose.test.yaml run --rm api pytest -q --tb=short
+          docker compose -f compose.test.yaml run --rm --no-deps -v "$PWD/scripts:/checks:ro" api sh -c 'ruff check /checks && ruff format --check /checks && pytest -q /checks/tests'
+      - name: Migration round trip and public interface
+        run: |
+          docker compose -f compose.test.yaml run --rm api alembic upgrade head
+          docker compose -f compose.test.yaml run --rm api alembic check
+          docker compose -f compose.test.yaml run --rm api alembic downgrade base
+          docker compose -f compose.test.yaml run --rm api alembic upgrade head
+          docker compose -f compose.test.yaml run --rm api python -c "import os; assert os.getuid() == 10001"
+          docker compose -f compose.test.yaml up -d api
+          for attempt in $(seq 1 30); do
+            curl --fail http://127.0.0.1:18017/health/ready && break
+            sleep 1
+          done
+          curl --fail http://127.0.0.1:18017/health/ready
+          curl --fail http://127.0.0.1:18017/
+      - name: Stop disposable services
+        if: always()
+        run: docker compose -f compose.test.yaml down

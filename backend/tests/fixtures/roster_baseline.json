@@ -1,0 +1,202 @@
+{
+  "schema_version": 2,
+  "source_id": "sportspulse-synthetic",
+  "dataset_key": "sp10-roster-demo",
+  "input_origin": "synthetic_fixture",
+  "permission_ref": "sportspulse-local-test-v1",
+  "scope": {
+    "kind": "roster_history",
+    "sport": "hockey"
+  },
+  "coverage": "partial",
+  "observation_basis": "source",
+  "snapshot_key": "baseline",
+  "observed_at": "2026-10-01T09:00:00Z",
+  "retrieved_at": "2026-10-01T09:05:00Z",
+  "evidence": [
+    {
+      "evidence_id": "baseline",
+      "url": "https://rosters.example.invalid/demo/october-baseline",
+      "source_date": "2026-10-01"
+    }
+  ],
+  "records": [
+    {
+      "record_id": "club-a",
+      "kind": "team",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "external": {
+          "namespace": "fixture.team",
+          "id": "club-a"
+        },
+        "name": "Демо: Полярные Кометы",
+        "sport": "hockey",
+        "country": "RU",
+        "kind": "club"
+      }
+    },
+    {
+      "record_id": "club-b",
+      "kind": "team",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "external": {
+          "namespace": "fixture.team",
+          "id": "club-b"
+        },
+        "name": "Демо: Северные Маяки",
+        "sport": "hockey",
+        "country": "RU",
+        "kind": "club"
+      }
+    },
+    {
+      "record_id": "national",
+      "kind": "team",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "external": {
+          "namespace": "fixture.team",
+          "id": "national"
+        },
+        "name": "Демо: Сборная Полярного кубка",
+        "sport": "hockey",
+        "country": "RU",
+        "kind": "national"
+      }
+    },
+    {
+      "record_id": "player",
+      "kind": "person",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "external": {
+          "namespace": "fixture.person",
+          "id": "player"
+        },
+        "name": "Демо: Арина Примерова"
+      }
+    },
+    {
+      "record_id": "coach",
+      "kind": "person",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "external": {
+          "namespace": "fixture.person",
+          "id": "coach"
+        },
+        "name": "Демо: Марк Вымыслов"
+      }
+    },
+    {
+      "record_id": "manager",
+      "kind": "person",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "external": {
+          "namespace": "fixture.person",
+          "id": "manager"
+        },
+        "name": "Демо: Ирина Сочинова"
+      }
+    },
+    {
+      "record_id": "player-alias",
+      "kind": "person_alias",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "person": {
+          "record_id": "player"
+        },
+        "alias": "Arina Primerova"
+      }
+    },
+    {
+      "record_id": "old-player",
+      "kind": "membership",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "person": {
+          "record_id": "player"
+        },
+        "team": {
+          "record_id": "club-a"
+        },
+        "role": "player",
+        "starts_on": "2026-09-05",
+        "source_role": "нападающий"
+      }
+    },
+    {
+      "record_id": "old-coach",
+      "kind": "membership",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "person": {
+          "record_id": "coach"
+        },
+        "team": {
+          "record_id": "club-a"
+        },
+        "role": "assistant_coach",
+        "starts_on": "2026-09-05",
+        "evidence_kind": "appointment"
+      }
+    },
+    {
+      "record_id": "analyst",
+      "kind": "membership",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "person": {
+          "record_id": "coach"
+        },
+        "team": {
+          "record_id": "club-a"
+        },
+        "role": "analyst",
+        "starts_on": "2026-09-05"
+      }
+    },
+    {
+      "record_id": "manager-role",
+      "kind": "membership",
+      "evidence_refs": [
+        "baseline"
+      ],
+      "data": {
+        "person": {
+          "record_id": "manager"
+        },
+        "team": {
+          "record_id": "club-a"
+        },
+        "role": "club_manager",
+        "starts_on": "2026-09-05",
+        "source_role": "менеджер клуба"
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>SportsPulse — хоккейный каталог</title>
+  <link rel="stylesheet" href="/dashboard/assets/style.css">
+  <script src="/dashboard/assets/subscriptions.js" defer></script>
+  <script src="/dashboard/assets/preferences.js" defer></script>
+  <script src="/dashboard/assets/news-content.js" defer></script>
+  <script src="/dashboard/assets/favorites.js" defer></script>
+  <script src="/dashboard/assets/dashboard.js" defer></script>
+  <script src="/dashboard/assets/account.js" defer></script>
+</head>
+<body data-public-site="true">
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#catalog"><span class="brand-mark" aria-hidden="true"></span>SportsPulse</a>
+      <nav aria-label="Разделы" id="navigation">
+        <a href="#catalog">Каталог</a>
+        <a href="#news">Новости лиги</a>
+        <a href="#my-news">Мои новости</a>
+        <a href="#favorites">Избранное</a>
+        <a href="#subscriptions">Подписки</a>
+        <a href="#preferences">Уведомления</a>
+      </nav>
+      <div class="topbar-actions">
+        <button class="account-button" id="open-account" type="button">Войти</button>
+        <a class="api-link" href="/docs">API ↗</a>
+      </div>
+    </div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+    <p class="empty" role="status">Загружаю каталог…</p>
+  </main>
+  <dialog class="account-dialog" id="account-dialog" aria-labelledby="account-title">
+    <div class="account-heading">
+      <h2 id="account-title">Учётная запись</h2>
+      <button id="close-account" type="button" aria-label="Закрыть">×</button>
+    </div>
+    <label id="account-mode-label">Действие
+      <select id="account-mode">
+        <option value="login">Войти</option>
+        <option value="register">Зарегистрироваться</option>
+        <option value="verify-email" hidden>Подтвердить email</option>
+        <option value="request-password-reset">Запросить сброс пароля</option>
+        <option value="reset-password" hidden>Задать новый пароль</option>
+      </select>
+    </label>
+    <form id="credentials-form" class="account-form" method="dialog">
+      <label id="account-email-label">Email
+        <input name="email" type="email" autocomplete="username" maxlength="320" required>
+      </label>
+      <label id="account-token-label" hidden>Код из письма
+        <input name="token" type="text" autocomplete="off" spellcheck="false"
+          minlength="43" maxlength="43" required disabled>
+      </label>
+      <label id="account-password-label">Пароль
+        <input name="password" type="password" autocomplete="current-password" maxlength="1024" required>
+      </label>
+      <button type="submit" id="account-submit">Войти</button>
+    </form>
+    <div id="account-profile" hidden>
+      <p id="account-email"></p>
+      <div class="account-actions">
+        <button type="button" data-session-action="logout">Выйти</button>
+        <button type="button" data-session-action="logout-all">Выйти на всех устройствах</button>
+      </div>
+      <details>
+        <summary>Удаление аккаунта</summary>
+        <form id="delete-account" class="account-form" method="dialog">
+          <p>Учётная запись и данные доступа будут удалены.</p>
+          <label>Текущий пароль
+            <input name="password" type="password" autocomplete="current-password" maxlength="1024" required>
+          </label>
+          <button type="submit">Удалить аккаунт</button>
+        </form>
+      </details>
+    </div>
+    <p id="account-status" role="status" aria-live="polite"></p>
+  </dialog>
+</body>
+</html>

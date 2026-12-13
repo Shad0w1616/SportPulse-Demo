@@ -1,0 +1,640 @@
+{
+  "league": "khl",
+  "channels": [
+    {
+      "handle": "khl_official_telegram",
+      "name": "КХЛ",
+      "kind": "league",
+      "teams": []
+    },
+    {
+      "handle": "hockeyonkp",
+      "name": "Хоккей на Кинопоиске",
+      "kind": "news",
+      "teams": []
+    },
+    {
+      "handle": "hockey_match",
+      "name": "Хоккей на Матч ТВ",
+      "kind": "news",
+      "teams": []
+    },
+    {
+      "handle": "hockeybz",
+      "name": "Хоккей без зрителей",
+      "kind": "news",
+      "teams": []
+    },
+    {
+      "handle": "transfers_khl",
+      "name": "Трансферы КХЛ",
+      "kind": "news",
+      "teams": []
+    },
+    {
+      "handle": "tebevukhokriknut",
+      "name": "Хайруллин Live",
+      "kind": "insider",
+      "teams": []
+    },
+    {
+      "handle": "roganov_hockey",
+      "name": "Роганов Хоккей",
+      "kind": "insider",
+      "teams": []
+    },
+    {
+      "handle": "hockey_vbros",
+      "name": "PRO наш Хоккей",
+      "kind": "insider",
+      "teams": []
+    },
+    {
+      "handle": "hc_spartak",
+      "name": "ХК «Спартак» Москва",
+      "kind": "club",
+      "teams": [
+        "spartak-moscow"
+      ]
+    },
+    {
+      "handle": "omskiyavangard",
+      "name": "ХК «Авангард» Омск",
+      "kind": "club",
+      "teams": [
+        "avangard-omsk"
+      ]
+    },
+    {
+      "handle": "cska_hockey",
+      "name": "ХК ЦСКА Москва",
+      "kind": "club",
+      "teams": [
+        "cska-moscow"
+      ]
+    },
+    {
+      "handle": "hclokomotiv_official",
+      "name": "ХК «Локомотив»",
+      "kind": "club",
+      "teams": [
+        "lokomotiv-yaroslavl"
+      ]
+    },
+    {
+      "handle": "hc_akbars",
+      "name": "ХК «Ак Барс»",
+      "kind": "club",
+      "teams": [
+        "ak-bars-kazan"
+      ]
+    },
+    {
+      "handle": "hcdinamoby",
+      "name": "ХК «Динамо» Минск",
+      "kind": "club",
+      "teams": [
+        "dinamo-minsk"
+      ]
+    },
+    {
+      "handle": "hctraktor",
+      "name": "ХК «Трактор»",
+      "kind": "club",
+      "teams": [
+        "traktor-chelyabinsk"
+      ]
+    },
+    {
+      "handle": "nppoteam",
+      "name": "#НППО I ОМСК I ХК «АВАНГАРД»",
+      "kind": "club",
+      "teams": [
+        "avangard-omsk"
+      ]
+    },
+    {
+      "handle": "omskhockey",
+      "name": "Вперёд, Авангард!",
+      "kind": "club",
+      "teams": [
+        "avangard-omsk"
+      ]
+    },
+    {
+      "handle": "fansector45",
+      "name": "ФАНАТСКИЙ СЕКТОР 4х5",
+      "kind": "club",
+      "teams": [
+        "avangard-omsk"
+      ]
+    },
+    {
+      "handle": "golyled",
+      "name": "Голый Лёд",
+      "kind": "club",
+      "teams": [
+        "avangard-omsk"
+      ]
+    },
+    {
+      "handle": "JustAvangard1",
+      "name": "Вперёд, наш Омский «Авангард»!",
+      "kind": "club",
+      "teams": [
+        "avangard-omsk"
+      ]
+    },
+    {
+      "handle": "hc_avtomobilist",
+      "name": "ХК «Автомобилист»",
+      "kind": "club",
+      "teams": [
+        "avtomobilist-yekaterinburg"
+      ]
+    },
+    {
+      "handle": "za_avtomobilist",
+      "name": "Берегись автомобиля!",
+      "kind": "club",
+      "teams": [
+        "avtomobilist-yekaterinburg"
+      ]
+    },
+    {
+      "handle": "beregis_brkng",
+      "name": "Авто:сигналка",
+      "kind": "club",
+      "teams": [
+        "avtomobilist-yekaterinburg"
+      ]
+    },
+    {
+      "handle": "hcadmiralru",
+      "name": "ХК \"Адмирал\"",
+      "kind": "club",
+      "teams": [
+        "admiral-vladivostok"
+      ]
+    },
+    {
+      "handle": "piratych13",
+      "name": "Пиратыч у борта🏴‍☠️🏒",
+      "kind": "club",
+      "teams": [
+        "admiral-vladivostok"
+      ]
+    },
+    {
+      "handle": "sledbarsa",
+      "name": "🐾 По следам барсов",
+      "kind": "club",
+      "teams": [
+        "ak-bars-kazan"
+      ]
+    },
+    {
+      "handle": "ab_novosti",
+      "name": "«Ак Барс» сообщает",
+      "kind": "club",
+      "teams": [
+        "ak-bars-kazan"
+      ]
+    },
+    {
+      "handle": "ak_bars_fans",
+      "name": "ОСКАЛ | Фан-клуб «Ак Барса»",
+      "kind": "club",
+      "teams": [
+        "ak-bars-kazan"
+      ]
+    },
+    {
+      "handle": "fanakbars",
+      "name": "ХК Ак Барс | Фан-NEWS",
+      "kind": "club",
+      "teams": [
+        "ak-bars-kazan"
+      ]
+    },
+    {
+      "handle": "stalbarsom",
+      "name": "Как я стал «Барсом»",
+      "kind": "club",
+      "teams": [
+        "ak-bars-kazan"
+      ]
+    },
+    {
+      "handle": "hcamur1957",
+      "name": "Территория Тигров | ХК «Амур»",
+      "kind": "club",
+      "teams": [
+        "amur-khabarovsk"
+      ]
+    },
+    {
+      "handle": "tropamitigra27",
+      "name": "Тигриными тропами",
+      "kind": "club",
+      "teams": [
+        "amur-khabarovsk"
+      ]
+    },
+    {
+      "handle": "hcbaryskz",
+      "name": "barys_official",
+      "kind": "club",
+      "teams": [
+        "barys-astana"
+      ]
+    },
+    {
+      "handle": "hcbarys",
+      "name": "Барыс / Сборная Казахстана по хоккею",
+      "kind": "club",
+      "teams": [
+        "barys-astana"
+      ]
+    },
+    {
+      "handle": "GolovoiObLed",
+      "name": "Головой Об Лёд/Хоккей Казахстана 🇰🇿",
+      "kind": "club",
+      "teams": [
+        "barys-astana"
+      ],
+      "requires_hockey_context": true
+    },
+    {
+      "handle": "zubrothers",
+      "name": "ZUBRothers",
+      "kind": "club",
+      "teams": [
+        "dinamo-minsk"
+      ]
+    },
+    {
+      "handle": "dinamominsk_belarushockey",
+      "name": "Динамо-Минск | Belarushockey.com",
+      "kind": "club",
+      "teams": [
+        "dinamo-minsk"
+      ]
+    },
+    {
+      "handle": "dynamo_ru",
+      "name": "ХК «Динамо» Москва | HC Dynamo Moscow",
+      "kind": "club",
+      "teams": [
+        "dynamo-moscow"
+      ]
+    },
+    {
+      "handle": "ulitkakoksa",
+      "name": "Улитки Кокарева️",
+      "kind": "club",
+      "teams": [
+        "dynamo-moscow"
+      ]
+    },
+    {
+      "handle": "emelyanovdynamo",
+      "name": "Подземелья новостей",
+      "kind": "club",
+      "teams": [
+        "dynamo-moscow"
+      ]
+    },
+    {
+      "handle": "dynamo_khl",
+      "name": "Хоккейный клуб Динамо Москва",
+      "kind": "club",
+      "teams": [
+        "dynamo-moscow"
+      ]
+    },
+    {
+      "handle": "volk_dynamo",
+      "name": "Волк Санитарович Лесов | Талисман ХК «Динамо» Москва 🐺",
+      "kind": "club",
+      "teams": [
+        "dynamo-moscow"
+      ]
+    },
+    {
+      "handle": "hc_lada",
+      "name": "ХК «Лада» Тольятти",
+      "kind": "club",
+      "teams": [
+        "lada-togliatti"
+      ]
+    },
+    {
+      "handle": "hclada",
+      "name": "Болельщики ХК \"Лада\"",
+      "kind": "club",
+      "teams": [
+        "lada-togliatti"
+      ]
+    },
+    {
+      "handle": "loko76",
+      "name": "50 оттенков бронепоезда | ХК «Локомотив» Ярославль",
+      "kind": "club",
+      "teams": [
+        "lokomotiv-yaroslavl"
+      ]
+    },
+    {
+      "handle": "hockeybrains",
+      "name": "Хоккейные головы",
+      "kind": "club",
+      "teams": [
+        "lokomotiv-yaroslavl"
+      ]
+    },
+    {
+      "handle": "lokoyar1",
+      "name": "ХК «Локомотив» — и точка",
+      "kind": "club",
+      "teams": [
+        "lokomotiv-yaroslavl"
+      ]
+    },
+    {
+      "handle": "hclokomotivru76",
+      "name": "Ярославский бронепоезд l ХК «Локомотив»",
+      "kind": "club",
+      "teams": [
+        "lokomotiv-yaroslavl"
+      ]
+    },
+    {
+      "handle": "hclokomotiv",
+      "name": "Локомотив Ярославль",
+      "kind": "club",
+      "teams": [
+        "lokomotiv-yaroslavl"
+      ]
+    },
+    {
+      "handle": "metallurgmgn",
+      "name": "ХК «Металлург»",
+      "kind": "club",
+      "teams": [
+        "metallurg-magnitogorsk"
+      ]
+    },
+    {
+      "handle": "sf_mmg",
+      "name": "Steel Fox | ХК «Металлург» Магнитогорск",
+      "kind": "club",
+      "teams": [
+        "metallurg-magnitogorsk"
+      ]
+    },
+    {
+      "handle": "hcmetallurgmagnitogorsk",
+      "name": "Стальной лис",
+      "kind": "club",
+      "teams": [
+        "metallurg-magnitogorsk"
+      ]
+    },
+    {
+      "handle": "wolfstaya",
+      "name": "Волчья стая. Канал ХК \"Нефтехимик\"",
+      "kind": "club",
+      "teams": [
+        "neftekhimik-nizhnekamsk"
+      ]
+    },
+    {
+      "handle": "hcsu61",
+      "name": "ХКСЮ",
+      "kind": "club",
+      "teams": [
+        "salavat-yulaev-ufa"
+      ]
+    },
+    {
+      "handle": "greenmachine_blog",
+      "name": "ХК Салават Юлаев / Green Machine fans",
+      "kind": "club",
+      "teams": [
+        "salavat-yulaev-ufa"
+      ]
+    },
+    {
+      "handle": "hockeyufa",
+      "name": "Уфа-Хоккей",
+      "kind": "club",
+      "teams": [
+        "salavat-yulaev-ufa"
+      ]
+    },
+    {
+      "handle": "hairullinhcsu",
+      "name": "Хайруллин про Салават",
+      "kind": "club",
+      "teams": [
+        "salavat-yulaev-ufa"
+      ]
+    },
+    {
+      "handle": "rinatbashirov",
+      "name": "Ярмарка мёда",
+      "kind": "club",
+      "teams": [
+        "salavat-yulaev-ufa"
+      ]
+    },
+    {
+      "handle": "hcseverstal",
+      "name": "ХК Северсталь",
+      "kind": "club",
+      "teams": [
+        "severstal-cherepovets"
+      ]
+    },
+    {
+      "handle": "shadragons",
+      "name": "Путь Дракона | Шанхай Дрэгонс",
+      "kind": "club",
+      "teams": [
+        "shanghai-dragons"
+      ]
+    },
+    {
+      "handle": "hockeyclubsibir",
+      "name": "ХК «Сибирь»",
+      "kind": "club",
+      "teams": [
+        "sibir-novosibirsk"
+      ]
+    },
+    {
+      "handle": "sibirhockeyclub",
+      "name": "ХК «Сибирь» сообщество фанатов",
+      "kind": "club",
+      "teams": [
+        "sibir-novosibirsk"
+      ]
+    },
+    {
+      "handle": "kb_hcsibir",
+      "name": "КБ ХК «Сибирь»",
+      "kind": "club",
+      "teams": [
+        "sibir-novosibirsk"
+      ]
+    },
+    {
+      "handle": "team1962sibir",
+      "name": "Команда 1962 | News HC Sibir",
+      "kind": "club",
+      "teams": [
+        "sibir-novosibirsk"
+      ]
+    },
+    {
+      "handle": "sibgestalt",
+      "name": "Сибирский Гештальт",
+      "kind": "club",
+      "teams": [
+        "sibir-novosibirsk"
+      ],
+      "requires_hockey_context": true
+    },
+    {
+      "handle": "hcska",
+      "name": "Хоккейный клуб СКА",
+      "kind": "club",
+      "teams": [
+        "ska-saint-petersburg"
+      ]
+    },
+    {
+      "handle": "hc_ska_ru",
+      "name": "ХК СКА Санкт-Петербург",
+      "kind": "club",
+      "teams": [
+        "ska-saint-petersburg"
+      ]
+    },
+    {
+      "handle": "prosm_puck",
+      "name": "Про Спартак. Хоккей",
+      "kind": "club",
+      "teams": [
+        "spartak-moscow"
+      ]
+    },
+    {
+      "handle": "Radivojevic92",
+      "name": "Радивоевич забьёт",
+      "kind": "club",
+      "teams": [
+        "spartak-moscow"
+      ]
+    },
+    {
+      "handle": "senchaiced",
+      "name": "Сенча со льдом",
+      "kind": "club",
+      "teams": [
+        "spartak-moscow"
+      ]
+    },
+    {
+      "handle": "spartakhc_rf",
+      "name": "ХК Спартак Москва",
+      "kind": "club",
+      "teams": [
+        "spartak-moscow"
+      ]
+    },
+    {
+      "handle": "kb_podcast",
+      "name": "Красно-Белый Подкаст | КБП",
+      "kind": "club",
+      "teams": [
+        "spartak-moscow"
+      ],
+      "requires_hockey_context": true
+    },
+    {
+      "handle": "torpedonn",
+      "name": "ХК Торпедо",
+      "kind": "club",
+      "teams": [
+        "torpedo-nizhny-novgorod"
+      ]
+    },
+    {
+      "handle": "hctrk",
+      "name": "Хоккейная Столица",
+      "kind": "club",
+      "teams": [
+        "traktor-chelyabinsk"
+      ]
+    },
+    {
+      "handle": "AltHockey",
+      "name": "Альтернативно одарённый хоккей.",
+      "kind": "club",
+      "teams": [
+        "traktor-chelyabinsk"
+      ]
+    },
+    {
+      "handle": "HockeySB74",
+      "name": "Hockey | SB🔝",
+      "kind": "club",
+      "teams": [
+        "traktor-chelyabinsk"
+      ]
+    },
+    {
+      "handle": "domgorit",
+      "name": "Дом горит, а мы катимся",
+      "kind": "club",
+      "teams": [
+        "traktor-chelyabinsk"
+      ]
+    },
+    {
+      "handle": "fant_raktor74",
+      "name": "Челябинский Трактор",
+      "kind": "club",
+      "teams": [
+        "traktor-chelyabinsk"
+      ]
+    },
+    {
+      "handle": "sochihc",
+      "name": "🔥Сочи.Огонь.🔥",
+      "kind": "club",
+      "teams": [
+        "hc-sochi"
+      ]
+    },
+    {
+      "handle": "cskahockey_ru",
+      "name": "ХК ЦСКА | КХЛ",
+      "kind": "club",
+      "teams": [
+        "cska-moscow"
+      ]
+    },
+    {
+      "handle": "leningradka39",
+      "name": "За пределами Ленинградки",
+      "kind": "club",
+      "teams": [
+        "cska-moscow"
+      ]
+    }
+  ]
+}

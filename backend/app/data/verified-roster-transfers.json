@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-11-19",
+  "transfers": [
+    {
+      "player_id": 23461,
+      "kind": "player_transfer",
+      "from_team_id": 7,
+      "to_team_id": 37,
+      "effective_on": "2026-11-18",
+      "source_url": "https://www.khl.ru/news/2026/11/18/568731.html"
+    },
+    {
+      "player_id": 42434,
+      "kind": "player_transfer",
+      "from_team_id": 37,
+      "to_team_id": 7,
+      "effective_on": "2026-11-18",
+      "source_url": "https://www.khl.ru/news/2026/11/18/568731.html"
+    },
+    {
+      "player_id": 27608,
+      "kind": "player_transfer",
+      "from_team_id": 37,
+      "to_team_id": 7,
+      "effective_on": "2026-11-18",
+      "source_url": "https://www.khl.ru/news/2026/11/18/568731.html"
+    }
+  ]
+}

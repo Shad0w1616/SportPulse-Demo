@@ -1,0 +1,30 @@
+name: sportnews-test
+
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: sportspulse_test
+      POSTGRES_USER: sportspulse
+      POSTGRES_PASSWORD: isolated-test-only
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U sportspulse -d sportspulse_test]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  api:
+    build: ./backend
+    environment:
+      APP_ENV: test
+      POSTGRES_HOST: db
+      POSTGRES_DB: sportspulse_test
+      POSTGRES_USER: sportspulse
+      POSTGRES_PASSWORD: isolated-test-only
+      SPORTSPULSE_TEST_DB: sportspulse_test
+    ports:
+      - "127.0.0.1:${TEST_APP_PORT:-18017}:8000"
+    depends_on:
+      db:
+        condition: service_healthy
