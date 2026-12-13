@@ -2,7 +2,16 @@
 
 Эта инструкция запускает полноценный API SportsPulse с PostgreSQL. Первый запуск создаёт БД, применяет миграции и загружает справочник клубов. Для просмотра каталога хватает HTTP через `port-forward`. Для проверки личного кабинета предусмотрен HTTPS через Ingress.
 
-Команды рассчитаны на Bash в Linux или WSL. Из корня репозитория должны быть доступны `minikube`, `docker` и `python3`. Minikube сам подберёт версию kubectl для своего кластера. В Windows запустите Linux engine Docker Desktop и включите интеграцию со своим дистрибутивом WSL. [Драйвер Docker для Minikube](https://minikube.sigs.k8s.io/docs/drivers/docker/)
+## Подготовьте Bash
+
+На Windows откройте профиль своего дистрибутива WSL в Windows Terminal и запустите `bash`. Запустите Docker Desktop в режиме Linux-контейнеров и включите интеграцию с этим дистрибутивом. В WSL диск `C:` доступен по пути `/mnt/c`. Если в пути к репозиторию есть пробелы, заключите его в кавычки при переходе через `cd`. [Драйвер Docker для Minikube](https://minikube.sigs.k8s.io/docs/drivers/docker/)
+
+В Linux или WSL перейдите в корень репозитория и выполните проверку. Первая строка должна вывести версию Bash, остальные — пути к программам. Minikube сам подберёт kubectl для своего кластера.
+
+```bash
+printf '%s\n' "${BASH_VERSION:?Откройте Bash}"
+command -v minikube docker python3
+```
 
 ## 1. Соберите образ и запустите приложение
 
