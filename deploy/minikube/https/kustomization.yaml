@@ -1,0 +1,24 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../app
+  - ingress.yaml
+patches:
+  - patch: |-
+      apiVersion: v1
+      kind: ConfigMap
+      metadata:
+        name: lab-config
+      data:
+        AUTH_ORIGIN: "https://sportspulse.test:8443"
+        PUBLIC_HOSTS: '["sportspulse.test"]'
+  - target:
+      kind: Deployment
+      name: lab-api
+    patch: |-
+      - op: replace
+        path: /spec/template/spec/containers/0/readinessProbe/httpGet/httpHeaders/0/value
+        value: sportspulse.test
+      - op: replace
+        path: /spec/template/spec/containers/0/livenessProbe/httpGet/httpHeaders/0/value
+        value: sportspulse.test
